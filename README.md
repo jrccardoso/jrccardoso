@@ -24,7 +24,8 @@
 
 Consultor de tecnologia focado em transformação com IA e modernização de software. No dia a dia trabalho em **agentificação do SDLC**, automação de QA/testes e migração de plataformas legacy para stacks modernas. Fora do trabalho, entusiasta de **home automation** e **AI Automation** — se envolve automatizar algo, provavelmente tenho um container a correr para isso.
 
-- 🔭 A trabalhar em plataformas de automação de testes E2E com análise de falhas por LLM e num orquestrador de releases (validação de PRs, eventos Kafka, SSO com Entra ID)
+- 🔭 A trabalhar em plataformas de automação de testes E2E que analisam falhas e corrigem automaticamente os scripts de teste com LLMs, e num orquestrador de releases com vistas dedicadas a cada perfil do SDLC
+- 🏗️ A ajudar a definir a arquitetura e a infraestrutura das aplicações, e a participar no desenho e implementação da agentificação do SDLC
 - 🌱 A aprofundar arquiteturas agentic (MCP, A2A), RAG, orquestração multi-agente e spec-driven development com agentes de código (Copilot, Claude Code, Agent Skills)
 - 🧪 Projetos pessoais: uma PWA de receitas e despensa (React + Firebase) e um tracker de investimentos (FastAPI + SQLite)
 - 🏠 A automatizar a casa com Home Assistant, Shelly e um Android TV que se porta bem
